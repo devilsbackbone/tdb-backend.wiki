@@ -11,6 +11,23 @@ curl -X POST --header 'Content-Type: application/json' --header 'Accept: text/ht
 
 2. You will receive a JWT token as text if successful, otherwise a JSON stating why you failed. If you need to see what your JWT token consists of, you can "decrypt" it at [https://jwt.io/](https://jwt.io/)
 
+A typical token looks like this decrypted:
+
+```
+{
+  "id": 1,
+  "user_name": "admin",
+  "user_role": [
+    "admin",
+    "user:1"
+  ],
+  "user_hash": "...",
+  "exp": 1585060122,
+  "nbf": 1582468112,
+  "iat": 1582468122
+}
+```
+
 3. Add this JWT token to your "Authorization" header, for example:
 
 ```
