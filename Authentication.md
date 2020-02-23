@@ -1,5 +1,3 @@
-# Authentication
-
 Authentication with the API is done the following way:
 
 1. Do a HTTP request, here represented with a CURL, to your preferred instance of the API, replace username and password with appropriate values.
