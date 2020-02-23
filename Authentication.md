@@ -28,7 +28,7 @@ A typical token looks like this decrypted:
 }
 ```
 
-3. Add this JWT token to your "Authorization" header, for example:
+3. Add the encrypted JWT token to your "Authorization" header, for example:
 
 ```
 curl -X GET --header 'Accept: application/json' --header 'Authorization: INSERT_TOKEN_HERE' 'http://localhost:8080/v1/users'
