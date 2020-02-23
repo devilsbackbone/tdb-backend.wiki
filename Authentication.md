@@ -9,7 +9,7 @@ curl -X POST --header 'Content-Type: application/json' --header 'Accept: text/ht
 }' 'http://localhost:8080/auth'
 ```
 
-2. You will receive a JWT token as text if successful, otherwise a JSON stating why you failed.
+2. You will receive a JWT token as text if successful, otherwise a JSON stating why you failed. If you need to see what your JWT token consists of, you can "decrypt" it at [https://jwt.io/](https://jwt.io/)
 
 3. Add this JWT token to your "Authorization" header, for example:
 
